@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailSecure | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">RS</div>
+            <div>
+                <h2>RetailSecure</h2>
+                <span>Employee Security</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">MENU</p>
+
+            <a href="dashboard.html" class="nav-link active">
+                Dashboard
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                My Profile
+            </a>
+
+            <a href="employees.html" class="nav-link manager-only">
+                Employees
+            </a>
+
+            <a href="audit-logs.html" class="nav-link manager-only">
+                Audit Logs
+            </a>
+
+            <a href="role-management.html" class="nav-link admin-only">
+                Role Management
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="logoutButton" class="logout-button">
+                Logout
+            </button>
+        </div>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="topbar">
+
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome to your secure workspace.</p>
+            </div>
+
+            <div class="user-info">
+
+                <div class="user-avatar" id="userAvatar">S</div>
+
+                <div>
+                    <strong id="topName">Employee</strong>
+                    <span id="topRole">Role</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <div class="dashboard-content">
+
+            <section class="welcome-section">
+
+                <h1 id="welcomeMessage">Hello!</h1>
+
+                <p>
+                    Here's an overview of your RetailSecure account.
+                </p>
+
+            </section>
+
+
+            <div class="overview-cards">
+
+                <div class="overview-card">
+
+                    <span class="card-label">Employee ID</span>
+
+                    <h2 id="employeeId">-</h2>
+
+                    <p>Your unique employee identifier</p>
+
+                </div>
+
+
+                <div class="overview-card">
+
+                    <span class="card-label">Your Role</span>
+
+                    <h2 id="employeeRole">-</h2>
+
+                    <p>Your assigned access level</p>
+
+                </div>
+
+
+                <div class="overview-card">
+
+                    <span class="card-label">Account Status</span>
+
+                    <h2 class="status-active">Active</h2>
+
+                    <p>Your account is currently enabled</p>
+
+                </div>
+
+            </div>
+
+
+            <section class="content-panel">
+
+                <h2>Welcome to RetailSecure</h2>
+
+                <p>
+                    RetailSecure protects retail employee accounts
+                    through secure authentication, role-based access
+                    control and security monitoring.
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

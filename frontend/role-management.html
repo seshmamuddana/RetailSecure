@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailSecure | Role Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">RS</div>
+            <div>
+                <h2>RetailSecure</h2>
+                <span>Employee Security</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">MENU</p>
+
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="profile.html" class="nav-link">My Profile</a>
+            <a href="employees.html" class="nav-link manager-only">Employees</a>
+            <a href="audit-logs.html" class="nav-link manager-only">Audit Logs</a>
+            <a href="role-management.html" class="nav-link active admin-only">Role Management</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="logoutButton" class="logout-button">Logout</button>
+        </div>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="topbar">
+
+            <div>
+                <h2>Role Management</h2>
+                <p>Manage employee roles and access permissions.</p>
+            </div>
+
+            <div class="user-info">
+
+                <div class="user-avatar" id="userAvatar">M</div>
+
+                <div>
+                    <strong id="topName">Employee</strong>
+                    <span id="topRole">Role</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <div class="dashboard-content">
+
+            <section class="welcome-section">
+                <h1>Role Management</h1>
+                <p>Assign or update employee roles within RetailSecure.</p>
+            </section>
+
+
+            <section class="content-panel">
+
+                <h2>Update Employee Role</h2>
+
+                <p>Select an employee and assign a new role.</p>
+
+                <div class="form-group">
+
+                    <label for="employeeSelect">Select Employee</label>
+
+                    <select id="employeeSelect">
+                        <option value="">Loading employees...</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="roleSelect">Select New Role</label>
+
+                    <select id="roleSelect">
+                        <option value="">Select a role</option>
+                        <option value="Cashier">Cashier</option>
+                        <option value="Inventory Clerk">Inventory Clerk</option>
+                        <option value="Store Manager">Store Manager</option>
+                        <option value="Owner/Admin">Owner/Admin</option>
+                    </select>
+
+                </div>
+
+
+                <button id="updateRoleButton" class="primary-button">
+                    Update Role
+                </button>
+
+                <p id="roleMessage"></p>
+
+            </section>
+
+
+            <section class="content-panel">
+
+                <h2>Employee Roles</h2>
+
+                <p>View the current role assigned to each employee.</p>
+
+                <div class="table-container">
+
+                    <table class="employee-table">
+
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Current Role</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="roleTableBody">
+                            <tr>
+                                <td colspan="4">Loading employees...</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/role-management.js"></script>
+
+</body>
+</html>

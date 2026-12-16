@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailSecure | My Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">RS</div>
+            <div>
+                <h2>RetailSecure</h2>
+                <span>Employee Security</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">MENU</p>
+
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+
+            <a href="profile.html" class="nav-link active">My Profile</a>
+
+            <a href="employees.html" class="nav-link manager-only">Employees</a>
+
+            <a href="audit-logs.html" class="nav-link manager-only">Audit Logs</a>
+
+            <a href="role-management.html" class="nav-link admin-only">Role Management</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="logoutButton" class="logout-button">
+                Logout
+            </button>
+        </div>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="topbar">
+
+            <div>
+                <h2>My Profile</h2>
+                <p>View your employee account information.</p>
+            </div>
+
+            <div class="user-info">
+
+                <div class="user-avatar" id="userAvatar">S</div>
+
+                <div>
+                    <strong id="topName">Employee</strong>
+                    <span id="topRole">Role</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <div class="dashboard-content">
+
+            <section class="welcome-section">
+
+                <h1>My Account</h1>
+
+                <p>
+                    Your personal employee information and access details.
+                </p>
+
+            </section>
+
+
+            <section class="content-panel">
+
+                <h2>Employee Information</h2>
+
+                <p>Your registered account details.</p>
+
+                <div class="profile-details">
+
+                    <div>
+                        <span>Employee Name</span>
+                        <strong id="profileName">Loading...</strong>
+                    </div>
+
+                    <div>
+                        <span>Employee ID</span>
+                        <strong id="profileId">Loading...</strong>
+                    </div>
+
+                    <div>
+                        <span>Email Address</span>
+                        <strong id="profileEmail">Loading...</strong>
+                    </div>
+
+                    <div>
+                        <span>Assigned Role</span>
+                        <strong id="profileRole">Loading...</strong>
+                    </div>
+
+                    <div>
+                        <span>Account Status</span>
+                        <strong class="status-active">Active</strong>
+                    </div>
+
+                </div>
+
+                <p id="profileMessage"></p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="js/profile.js"></script>
+
+</body>
+</html>

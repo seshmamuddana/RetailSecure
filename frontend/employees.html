@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailSecure | Employees</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">RS</div>
+            <div>
+                <h2>RetailSecure</h2>
+                <span>Employee Security</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">MENU</p>
+
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="profile.html" class="nav-link">My Profile</a>
+            <a href="employees.html" class="nav-link active manager-only">Employees</a>
+            <a href="audit-logs.html" class="nav-link manager-only">Audit Logs</a>
+            <a href="role-management.html" class="nav-link admin-only">Role Management</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="logoutButton" class="logout-button">Logout</button>
+        </div>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="topbar">
+
+            <div>
+                <h2>Employee Management</h2>
+                <p>View and manage employee account access.</p>
+            </div>
+
+            <div class="user-info">
+                <div class="user-avatar" id="userAvatar">S</div>
+                <div>
+                    <strong id="topName">Employee</strong>
+                    <span id="topRole">Role</span>
+                </div>
+            </div>
+
+        </header>
+
+
+        <div class="dashboard-content">
+
+            <section class="welcome-section">
+                <h1>Employees</h1>
+                <p>Manage employee account status and access.</p>
+            </section>
+
+
+            <section class="content-panel">
+
+                <h2>Employee Directory</h2>
+
+                <p>View registered employees and their account status.</p>
+
+                <div class="table-container">
+
+                    <table class="employee-table">
+
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="employeeTableBody">
+                            <tr>
+                                <td colspan="6">Loading employees...</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p id="employeeMessage"></p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/employees.js"></script>
+
+</body>
+</html>

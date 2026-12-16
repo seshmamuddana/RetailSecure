@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailSecure | Audit Logs</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">RS</div>
+            <div>
+                <h2>RetailSecure</h2>
+                <span>Employee Security</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">MENU</p>
+
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="profile.html" class="nav-link">My Profile</a>
+            <a href="employees.html" class="nav-link manager-only">Employees</a>
+            <a href="audit-logs.html" class="nav-link active manager-only">Audit Logs</a>
+            <a href="role-management.html" class="nav-link admin-only">Role Management</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="logoutButton" class="logout-button">Logout</button>
+        </div>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="topbar">
+
+            <div>
+                <h2>Security Audit Logs</h2>
+                <p>Monitor employee activities and security events.</p>
+            </div>
+
+            <div class="user-info">
+
+                <div class="user-avatar" id="userAvatar">S</div>
+
+                <div>
+                    <strong id="topName">Employee</strong>
+                    <span id="topRole">Role</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <div class="dashboard-content">
+
+            <section class="welcome-section">
+                <h1>Audit Logs</h1>
+                <p>Review recorded security events across RetailSecure.</p>
+            </section>
+
+
+            <section class="content-panel">
+
+                <h2>Security Activity</h2>
+
+                <p>Review employee authentication and account activities.</p>
+
+                <div class="table-container">
+
+                    <table class="employee-table">
+
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Action</th>
+                                <th>Description</th>
+                                <th>Date & Time</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="auditTableBody">
+                            <tr>
+                                <td colspan="4">Loading audit logs...</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p id="auditMessage"></p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/audit-logs.js"></script>
+
+</body>
+</html>
