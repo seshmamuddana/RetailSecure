@@ -1,4 +1,6 @@
 
+import os
+
 from fastapi import FastAPI, Depends, Request
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy.orm import Session
@@ -16,11 +18,17 @@ from schemas.auth import SignupRequest, SigninRequest
 app = FastAPI(title="RetailSecure")
 
 
+FRONTEND_URL = os.getenv(
+    "FRONTEND_URL",
+    "http://127.0.0.1:5500"
+)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://127.0.0.1:5500",
-        "http://localhost:5500"
+        "http://localhost:5500",
+        FRONTEND_URL
     ],
     allow_credentials=True,
     allow_methods=["*"],
